@@ -63,7 +63,6 @@ A Go-based media service built for concurrent workloads, secure uploads, backgro
 | --- | --- |
 | **Languages** | Go · C++ |
 | **Backend** | Go standard library · Gin |
-| **Real-time** | C++ · uWebSockets |
 | **Data & messaging** | MongoDB · Redis · Redis Streams · Asynq |
 | **Infrastructure** | Linux · Docker · Nginx · Git |
 
