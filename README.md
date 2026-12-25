@@ -11,7 +11,7 @@
       <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg/1f1ee-1f1f6.svg" width="64" alt="Iraq flag" style="border-radius: 8px;">
     </td>
     <td valign="middle">
-      <strong>16 years old</strong><br>
+      <strong>17 years old</strong><br>
       From Iraq
     </td>
   </tr>
